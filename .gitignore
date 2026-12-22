@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dev-dist/
+coverage/
+*.tsbuildinfo
+
+# Variables d'environnement : seules les valeurs vides de l'exemple sont suivies
+.env*
+!.env.example
+
+.vercel/
+supabase/.temp/
+*.log
+.DS_Store
